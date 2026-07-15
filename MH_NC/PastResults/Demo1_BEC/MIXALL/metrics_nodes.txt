@@ -1,0 +1,1710 @@
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 248.20
+Max Delay: 458.00
+Mean NC Delay: 247.98
+Max NC Delay: 458.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.91
+Max Real Delay: 27.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 207.58
+Max Delay: 425.00
+Mean NC Delay: 207.34
+Max NC Delay: 425.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.83
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 229.93
+Max Delay: 467.00
+Mean NC Delay: 229.62
+Max NC Delay: 467.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.91
+Max Real Delay: 16.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 149.15
+Max Delay: 327.00
+Mean NC Delay: 148.93
+Max NC Delay: 327.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.76
+Max Real Delay: 27.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 216.39
+Max Delay: 487.00
+Mean NC Delay: 216.04
+Max NC Delay: 487.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 5.07
+Max Real Delay: 32.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 192.28
+Max Delay: 389.00
+Mean NC Delay: 191.98
+Max NC Delay: 389.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.83
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 191.56
+Max Delay: 389.00
+Mean NC Delay: 191.24
+Max NC Delay: 389.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.80
+Max Real Delay: 13.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 201.85
+Max Delay: 435.00
+Mean NC Delay: 201.50
+Max NC Delay: 435.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.92
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 193.60
+Max Delay: 357.00
+Mean NC Delay: 193.42
+Max NC Delay: 357.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.70
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 211.69
+Max Delay: 447.00
+Mean NC Delay: 211.46
+Max NC Delay: 447.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.82
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 136.21
+Max Delay: 259.00
+Mean NC Delay: 136.17
+Max NC Delay: 259.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.49
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 214.09
+Max Delay: 403.00
+Mean NC Delay: 213.93
+Max NC Delay: 403.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.76
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 220.40
+Max Delay: 477.00
+Mean NC Delay: 220.08
+Max NC Delay: 477.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.97
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 176.12
+Max Delay: 344.00
+Mean NC Delay: 176.02
+Max NC Delay: 344.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.72
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 205.00
+Max Delay: 416.00
+Mean NC Delay: 204.81
+Max NC Delay: 416.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.82
+Max Real Delay: 20.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 177.17
+Max Delay: 393.00
+Mean NC Delay: 176.99
+Max NC Delay: 393.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.81
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 208.55
+Max Delay: 452.00
+Mean NC Delay: 208.26
+Max NC Delay: 452.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.90
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 118.23
+Max Delay: 247.00
+Mean NC Delay: 118.21
+Max NC Delay: 247.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.49
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 115.87
+Max Delay: 251.00
+Mean NC Delay: 115.87
+Max NC Delay: 251.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.43
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 224.69
+Max Delay: 367.00
+Mean NC Delay: 224.46
+Max NC Delay: 367.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.78
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 207.76
+Max Delay: 413.00
+Mean NC Delay: 207.42
+Max NC Delay: 413.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.88
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 107.20
+Max Delay: 207.00
+Mean NC Delay: 107.18
+Max NC Delay: 207.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.40
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 160.85
+Max Delay: 375.00
+Mean NC Delay: 160.78
+Max NC Delay: 375.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.66
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 223.60
+Max Delay: 392.00
+Mean NC Delay: 223.41
+Max NC Delay: 392.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.76
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 231.50
+Max Delay: 505.00
+Mean NC Delay: 231.30
+Max NC Delay: 505.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.91
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 148.07
+Max Delay: 271.00
+Mean NC Delay: 148.02
+Max NC Delay: 271.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.50
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 215.75
+Max Delay: 429.00
+Mean NC Delay: 215.53
+Max NC Delay: 429.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.85
+Max Real Delay: 18.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 182.96
+Max Delay: 422.00
+Mean NC Delay: 182.76
+Max NC Delay: 422.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.81
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 198.31
+Max Delay: 394.00
+Mean NC Delay: 198.12
+Max NC Delay: 393.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.80
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 257.76
+Max Delay: 451.00
+Mean NC Delay: 257.55
+Max NC Delay: 451.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.95
+Max Real Delay: 24.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 153.31
+Max Delay: 293.00
+Mean NC Delay: 153.25
+Max NC Delay: 293.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.56
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 205.03
+Max Delay: 415.00
+Mean NC Delay: 204.72
+Max NC Delay: 415.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.87
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 187.31
+Max Delay: 403.00
+Mean NC Delay: 187.15
+Max NC Delay: 403.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.82
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 254.40
+Max Delay: 469.00
+Mean NC Delay: 254.19
+Max NC Delay: 469.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.90
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 171.41
+Max Delay: 289.00
+Mean NC Delay: 171.34
+Max NC Delay: 289.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.61
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 100.01
+Max Delay: 241.00
+Mean NC Delay: 100.00
+Max NC Delay: 241.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.45
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 136.35
+Max Delay: 233.00
+Mean NC Delay: 136.32
+Max NC Delay: 233.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.42
+Max Real Delay: 13.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 242.09
+Max Delay: 434.00
+Mean NC Delay: 241.88
+Max NC Delay: 433.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.85
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 206.40
+Max Delay: 431.00
+Mean NC Delay: 206.13
+Max NC Delay: 431.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.88
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 188.56
+Max Delay: 387.00
+Mean NC Delay: 188.40
+Max NC Delay: 387.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.72
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 244.54
+Max Delay: 461.00
+Mean NC Delay: 244.22
+Max NC Delay: 461.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.92
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 158.28
+Max Delay: 380.00
+Mean NC Delay: 158.15
+Max NC Delay: 380.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.71
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.47
+Delivery Rate: 0.47
+Channel Usage Rate: 1.00
+Mean Delay: 111.84
+Max Delay: 221.00
+Mean NC Delay: 111.79
+Max NC Delay: 221.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.54
+Max Real Delay: 32.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 202.87
+Max Delay: 369.00
+Mean NC Delay: 202.66
+Max NC Delay: 369.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.77
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 202.25
+Max Delay: 426.00
+Mean NC Delay: 201.94
+Max NC Delay: 426.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.94
+Max Real Delay: 22.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 193.65
+Max Delay: 403.00
+Mean NC Delay: 193.35
+Max NC Delay: 403.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.92
+Max Real Delay: 27.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 197.19
+Max Delay: 395.00
+Mean NC Delay: 196.99
+Max NC Delay: 395.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.80
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 209.34
+Max Delay: 417.00
+Mean NC Delay: 209.02
+Max NC Delay: 417.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.87
+Max Real Delay: 16.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 166.44
+Max Delay: 385.00
+Mean NC Delay: 166.28
+Max NC Delay: 385.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.77
+Max Real Delay: 24.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 190.97
+Max Delay: 389.00
+Mean NC Delay: 190.78
+Max NC Delay: 389.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.75
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 181.03
+Max Delay: 325.00
+Mean NC Delay: 180.94
+Max NC Delay: 325.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.61
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 206.77
+Max Delay: 415.00
+Mean NC Delay: 206.54
+Max NC Delay: 415.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.81
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 156.30
+Max Delay: 287.00
+Mean NC Delay: 156.27
+Max NC Delay: 287.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.50
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 213.95
+Max Delay: 429.00
+Mean NC Delay: 213.76
+Max NC Delay: 429.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.85
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 139.99
+Max Delay: 333.00
+Mean NC Delay: 139.97
+Max NC Delay: 333.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.59
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 230.12
+Max Delay: 467.00
+Mean NC Delay: 229.88
+Max NC Delay: 467.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.94
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 191.88
+Max Delay: 366.00
+Mean NC Delay: 191.69
+Max NC Delay: 366.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.71
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 202.59
+Max Delay: 431.00
+Mean NC Delay: 202.40
+Max NC Delay: 431.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.88
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 195.50
+Max Delay: 395.00
+Mean NC Delay: 195.28
+Max NC Delay: 395.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.78
+Max Real Delay: 16.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 231.78
+Max Delay: 397.00
+Mean NC Delay: 231.57
+Max NC Delay: 397.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.79
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 241.43
+Max Delay: 473.00
+Mean NC Delay: 241.11
+Max NC Delay: 473.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.93
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 179.29
+Max Delay: 378.00
+Mean NC Delay: 179.05
+Max NC Delay: 378.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.89
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 141.91
+Max Delay: 317.00
+Mean NC Delay: 141.81
+Max NC Delay: 316.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.62
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 206.17
+Max Delay: 412.00
+Mean NC Delay: 206.00
+Max NC Delay: 412.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.82
+Max Real Delay: 24.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 211.38
+Max Delay: 399.00
+Mean NC Delay: 211.18
+Max NC Delay: 399.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.78
+Max Real Delay: 18.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 234.49
+Max Delay: 481.00
+Mean NC Delay: 234.28
+Max NC Delay: 481.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.90
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 233.31
+Max Delay: 455.00
+Mean NC Delay: 233.00
+Max NC Delay: 455.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.94
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 199.27
+Max Delay: 417.00
+Mean NC Delay: 199.01
+Max NC Delay: 417.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.89
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 175.36
+Max Delay: 383.00
+Mean NC Delay: 175.17
+Max NC Delay: 383.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.78
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 217.27
+Max Delay: 411.00
+Mean NC Delay: 216.96
+Max NC Delay: 411.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.84
+Max Real Delay: 16.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 204.64
+Max Delay: 437.00
+Mean NC Delay: 204.35
+Max NC Delay: 437.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.86
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 171.55
+Max Delay: 339.00
+Mean NC Delay: 171.36
+Max NC Delay: 339.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.70
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 176.89
+Max Delay: 387.00
+Mean NC Delay: 176.73
+Max NC Delay: 387.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.77
+Max Real Delay: 27.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 132.12
+Max Delay: 285.00
+Mean NC Delay: 132.06
+Max NC Delay: 285.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.58
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 231.75
+Max Delay: 453.00
+Mean NC Delay: 231.53
+Max NC Delay: 453.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.93
+Max Real Delay: 27.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 202.11
+Max Delay: 347.00
+Mean NC Delay: 201.98
+Max NC Delay: 347.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.68
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 200.26
+Max Delay: 429.00
+Mean NC Delay: 200.07
+Max NC Delay: 429.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.83
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 181.34
+Max Delay: 341.00
+Mean NC Delay: 181.21
+Max NC Delay: 341.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.65
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 182.00
+Max Delay: 339.00
+Mean NC Delay: 181.81
+Max NC Delay: 339.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.69
+Max Real Delay: 14.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 212.29
+Max Delay: 423.00
+Mean NC Delay: 212.07
+Max NC Delay: 423.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.82
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 235.10
+Max Delay: 522.00
+Mean NC Delay: 234.78
+Max NC Delay: 522.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 5.20
+Max Real Delay: 33.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 219.95
+Max Delay: 489.00
+Mean NC Delay: 219.62
+Max NC Delay: 489.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 5.02
+Max Real Delay: 25.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 222.92
+Max Delay: 465.00
+Mean NC Delay: 222.67
+Max NC Delay: 465.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.89
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 207.19
+Max Delay: 403.00
+Mean NC Delay: 206.99
+Max NC Delay: 403.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.78
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 159.26
+Max Delay: 331.00
+Mean NC Delay: 159.13
+Max NC Delay: 331.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.67
+Max Real Delay: 19.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 148.44
+Max Delay: 335.00
+Mean NC Delay: 148.23
+Max NC Delay: 335.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.71
+Max Real Delay: 15.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 142.73
+Max Delay: 297.00
+Mean NC Delay: 142.70
+Max NC Delay: 297.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.54
+Max Real Delay: 17.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.44
+Delivery Rate: 0.44
+Channel Usage Rate: 1.00
+Mean Delay: 258.54
+Max Delay: 473.00
+Mean NC Delay: 258.34
+Max NC Delay: 473.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.94
+Max Real Delay: 21.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.45
+Delivery Rate: 0.45
+Channel Usage Rate: 1.00
+Mean Delay: 202.45
+Max Delay: 419.00
+Mean NC Delay: 202.15
+Max NC Delay: 419.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.85
+Max Real Delay: 16.00
+
+-----------------------------------
+
+Node 1:
+Normalized Goodput: 0.46
+Delivery Rate: 0.46
+Channel Usage Rate: 1.00
+Mean Delay: 184.10
+Max Delay: 354.00
+Mean NC Delay: 183.92
+Max NC Delay: 353.00
+
+-- Real --
+Normalized Goodput Real: 0.50
+Delivery Rate Real: 0.50
+Channel Usage Rate Real: 1.00
+
+Mean Real Delay: 4.71
+Max Real Delay: 16.00
+
+-----------------------------------
+

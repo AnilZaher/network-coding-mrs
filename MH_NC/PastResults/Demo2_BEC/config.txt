@@ -1,0 +1,45 @@
+{
+    "param": {
+        "rtt": [
+            10
+        ],
+        "project_folder": "d:\\OneDrive - Technion\\B.s.c\\Technion_OpenUni\\ProjectB\\ACRLNC_Robotics_FEC\\MH_NC",
+        "results_folder": "d:\\OneDrive - Technion\\B.s.c\\Technion_OpenUni\\ProjectB\\ACRLNC_Robotics_FEC\\MH_NC\\Results",
+        "results_filename_base": "Demo2",
+        "results_filename": "",
+        "T": 6003,
+        "debug": false,
+        "rep": 90,
+        "er_rates": [
+            0.4
+        ],
+        "er_var_ind": [
+            0
+        ],
+        "er_var_values": [
+            0.4,
+            0.4,
+            1
+        ],
+        "er_load": "from_csv",
+        "er_type": "SINR",
+        "ge_channel": [
+            1
+        ],
+        "er_series_path": "",
+        "er_estimate_type": "stat",
+        "sigma": 1,
+        "print_flag": false,
+        "prot_type": "",
+        "in_type": "const",
+        "data_storage": null,
+        "beta": 3.0,
+        "FEC_type": "geometric"
+    },
+    "run_index": {
+        "rep_index": 0,
+        "rtt_index": 0,
+        "er_var_index": 0,
+        "ber_process": null
+    }
+}

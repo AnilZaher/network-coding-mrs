@@ -1,0 +1,1380 @@
+Running MIXALL protocol
+--- RTT=10, er_rates=[0.4], Repetition 1 ---
+time: 49.64365100860596
+max window length: 9
+mean window length: 1.1224031443009546
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.27
+Max Delay: 32.00
+Mean NC Delay: 7.26
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 2 ---
+time: 51.64456105232239
+max window length: 7
+mean window length: 1.12429696287964
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.21
+Max Delay: 26.00
+Mean NC Delay: 7.21
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 3 ---
+time: 51.946911334991455
+max window length: 11
+mean window length: 1.1142697881828316
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.24
+Max Delay: 38.00
+Mean NC Delay: 7.24
+Max NC Delay: 38.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 4 ---
+time: 52.66272163391113
+max window length: 10
+mean window length: 1.0852334419109664
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.96
+Max Delay: 35.00
+Mean NC Delay: 6.95
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 5 ---
+time: 42.82624292373657
+max window length: 13
+mean window length: 1.1118530884808013
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.23
+Max Delay: 43.00
+Mean NC Delay: 7.23
+Max NC Delay: 43.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 6 ---
+time: 33.665385484695435
+max window length: 9
+mean window length: 1.1198879551820728
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.23
+Max Delay: 31.00
+Mean NC Delay: 7.22
+Max NC Delay: 31.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 7 ---
+time: 35.07934331893921
+max window length: 8
+mean window length: 1.0947426067907995
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.01
+Max Delay: 29.00
+Mean NC Delay: 7.01
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 8 ---
+time: 37.13767981529236
+max window length: 8
+mean window length: 1.1044198895027624
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.06
+Max Delay: 29.00
+Mean NC Delay: 7.05
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 9 ---
+time: 33.16689133644104
+max window length: 8
+mean window length: 1.1044198895027624
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.10
+Max Delay: 28.00
+Mean NC Delay: 7.10
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 10 ---
+time: 35.08715319633484
+max window length: 8
+mean window length: 1.0930487137383689
+---- Full System ----
+last dec: 1997, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.01
+Max Delay: 28.00
+Mean NC Delay: 7.00
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 11 ---
+time: 34.088571310043335
+max window length: 7
+mean window length: 1.092946965554948
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.04
+Max Delay: 27.00
+Mean NC Delay: 7.05
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 12 ---
+time: 34.84705138206482
+max window length: 9
+mean window length: 1.1161362367392518
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.22
+Max Delay: 32.00
+Mean NC Delay: 7.21
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 13 ---
+time: 33.71600365638733
+max window length: 7
+mean window length: 1.1155133928571428
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.14
+Max Delay: 26.00
+Mean NC Delay: 7.14
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 14 ---
+time: 33.67783069610596
+max window length: 6
+mean window length: 1.1068660022148393
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.07
+Max Delay: 24.00
+Mean NC Delay: 7.07
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 15 ---
+time: 35.16227078437805
+max window length: 11
+mean window length: 1.1136490250696378
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.22
+Max Delay: 38.00
+Mean NC Delay: 7.22
+Max NC Delay: 38.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 16 ---
+time: 34.270888328552246
+max window length: 8
+mean window length: 1.1162660704304082
+---- Full System ----
+last dec: 1997, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.20
+Max Delay: 29.00
+Mean NC Delay: 7.20
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 17 ---
+time: 34.855125188827515
+max window length: 5
+mean window length: 1.0935448577680524
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.97
+Max Delay: 21.00
+Mean NC Delay: 6.97
+Max NC Delay: 20.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 18 ---
+time: 32.806360721588135
+max window length: 7
+mean window length: 1.0899672846237731
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.01
+Max Delay: 26.00
+Mean NC Delay: 7.00
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 19 ---
+time: 34.33777737617493
+max window length: 11
+mean window length: 1.1312959818902093
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.33
+Max Delay: 38.00
+Mean NC Delay: 7.33
+Max NC Delay: 37.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 20 ---
+time: 34.53366494178772
+max window length: 8
+mean window length: 1.105641592920354
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.18
+Max Delay: 29.00
+Mean NC Delay: 7.17
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 21 ---
+time: 34.45697522163391
+max window length: 9
+mean window length: 1.0935448577680524
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.99
+Max Delay: 31.00
+Mean NC Delay: 6.99
+Max NC Delay: 31.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 22 ---
+time: 34.3505642414093
+max window length: 6
+mean window length: 1.100770925110132
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.03
+Max Delay: 23.00
+Mean NC Delay: 7.04
+Max NC Delay: 22.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 23 ---
+time: 34.186322927474976
+max window length: 9
+mean window length: 1.0995599559955995
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.11
+Max Delay: 32.00
+Mean NC Delay: 7.11
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 24 ---
+time: 36.72844982147217
+max window length: 9
+mean window length: 1.1224031443009546
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.27
+Max Delay: 31.00
+Mean NC Delay: 7.26
+Max NC Delay: 31.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 25 ---
+time: 34.7513530254364
+max window length: 16
+mean window length: 1.1136490250696378
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.33
+Max Delay: 52.00
+Mean NC Delay: 7.32
+Max NC Delay: 52.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 26 ---
+time: 35.94408178329468
+max window length: 8
+mean window length: 1.1117908787541713
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.14
+Max Delay: 29.00
+Mean NC Delay: 7.13
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 27 ---
+time: 33.506906509399414
+max window length: 10
+mean window length: 1.1044776119402986
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.16
+Max Delay: 34.00
+Mean NC Delay: 7.16
+Max NC Delay: 34.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 28 ---
+time: 35.05760383605957
+max window length: 8
+mean window length: 1.0887799564270153
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.98
+Max Delay: 29.00
+Mean NC Delay: 7.00
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 29 ---
+time: 34.8459677696228
+max window length: 7
+mean window length: 1.0770474137931034
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.91
+Max Delay: 25.00
+Mean NC Delay: 6.90
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 30 ---
+time: 35.14223670959473
+max window length: 9
+mean window length: 1.1155133928571428
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.18
+Max Delay: 31.00
+Mean NC Delay: 7.17
+Max NC Delay: 31.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 31 ---
+time: 34.85335397720337
+max window length: 10
+mean window length: 1.117384013415316
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.21
+Max Delay: 34.00
+Mean NC Delay: 7.21
+Max NC Delay: 34.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 32 ---
+time: 33.65466856956482
+max window length: 6
+mean window length: 1.0935448577680524
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.02
+Max Delay: 23.00
+Mean NC Delay: 7.01
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 33 ---
+time: 34.383482456207275
+max window length: 8
+mean window length: 1.1224031443009546
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.23
+Max Delay: 28.00
+Mean NC Delay: 7.22
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 34 ---
+time: 34.25846886634827
+max window length: 12
+mean window length: 1.117384013415316
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.24
+Max Delay: 42.00
+Mean NC Delay: 7.24
+Max NC Delay: 41.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 35 ---
+time: 34.4650559425354
+max window length: 6
+mean window length: 1.0906113537117903
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.97
+Max Delay: 24.00
+Mean NC Delay: 6.97
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 36 ---
+time: 32.80182981491089
+max window length: 6
+mean window length: 1.0996147495872317
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.02
+Max Delay: 23.00
+Mean NC Delay: 7.01
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 37 ---
+time: 34.3201961517334
+max window length: 8
+mean window length: 1.0923497267759563
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.02
+Max Delay: 29.00
+Mean NC Delay: 7.01
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 38 ---
+time: 36.47822141647339
+max window length: 9
+mean window length: 1.1224031443009546
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.25
+Max Delay: 32.00
+Mean NC Delay: 7.25
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 39 ---
+time: 35.68365001678467
+max window length: 12
+mean window length: 1.1019845644983461
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.12
+Max Delay: 42.00
+Mean NC Delay: 7.12
+Max NC Delay: 41.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 40 ---
+time: 38.9984290599823
+max window length: 6
+mean window length: 1.0953424657534248
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.01
+Max Delay: 23.00
+Mean NC Delay: 7.01
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 41 ---
+time: 34.26442241668701
+max window length: 7
+mean window length: 1.0983516483516484
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.04
+Max Delay: 25.00
+Mean NC Delay: 7.04
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 42 ---
+time: 33.48065710067749
+max window length: 10
+mean window length: 1.1155133928571428
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.15
+Max Delay: 36.00
+Mean NC Delay: 7.17
+Max NC Delay: 35.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 43 ---
+time: 34.07921361923218
+max window length: 7
+mean window length: 1.1180089485458613
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.17
+Max Delay: 26.00
+Mean NC Delay: 7.17
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 44 ---
+time: 32.52512741088867
+max window length: 10
+mean window length: 1.1274675690919347
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.35
+Max Delay: 35.00
+Mean NC Delay: 7.34
+Max NC Delay: 35.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 45 ---
+time: 34.73044300079346
+max window length: 7
+mean window length: 1.109938922820655
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.20
+Max Delay: 27.00
+Mean NC Delay: 7.16
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 46 ---
+time: 34.288634300231934
+max window length: 11
+mean window length: 1.1148912437255996
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.27
+Max Delay: 37.00
+Mean NC Delay: 7.26
+Max NC Delay: 37.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 47 ---
+time: 35.91190958023071
+max window length: 8
+mean window length: 1.1117908787541713
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.11
+Max Delay: 30.00
+Mean NC Delay: 7.11
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 48 ---
+time: 35.99417543411255
+max window length: 7
+mean window length: 1.1230337078651684
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.20
+Max Delay: 25.00
+Mean NC Delay: 7.20
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 49 ---
+time: 35.25398921966553
+max window length: 8
+mean window length: 1.1130289532293987
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.14
+Max Delay: 28.00
+Mean NC Delay: 7.14
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 50 ---
+time: 34.96003270149231
+max window length: 9
+mean window length: 1.0923497267759563
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.07
+Max Delay: 32.00
+Mean NC Delay: 7.05
+Max NC Delay: 30.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 51 ---
+time: 35.124932050704956
+max window length: 7
+mean window length: 1.1032008830022075
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.10
+Max Delay: 25.00
+Mean NC Delay: 7.10
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 52 ---
+time: 33.4455406665802
+max window length: 12
+mean window length: 1.1261971830985915
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.32
+Max Delay: 41.00
+Mean NC Delay: 7.32
+Max NC Delay: 41.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 53 ---
+time: 37.91163206100464
+max window length: 8
+mean window length: 1.1074792243767313
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.09
+Max Delay: 28.00
+Mean NC Delay: 7.08
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 54 ---
+time: 41.25704741477966
+max window length: 7
+mean window length: 1.1044198895027624
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.08
+Max Delay: 25.00
+Mean NC Delay: 7.07
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 55 ---
+time: 36.46252751350403
+max window length: 8
+mean window length: 1.1217732884399552
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.22
+Max Delay: 28.00
+Mean NC Delay: 7.21
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 56 ---
+time: 36.704445362091064
+max window length: 8
+mean window length: 1.097145993413831
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.03
+Max Delay: 29.00
+Mean NC Delay: 7.03
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 57 ---
+time: 35.09289598464966
+max window length: 6
+mean window length: 1.092946965554948
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.96
+Max Delay: 22.00
+Mean NC Delay: 6.95
+Max NC Delay: 22.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 58 ---
+time: 35.99707007408142
+max window length: 18
+mean window length: 1.1161362367392518
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.35
+Max Delay: 59.00
+Mean NC Delay: 7.33
+Max NC Delay: 59.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 59 ---
+time: 36.010441303253174
+max window length: 9
+mean window length: 1.112409571508069
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.15
+Max Delay: 32.00
+Mean NC Delay: 7.14
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 60 ---
+time: 34.98447513580322
+max window length: 9
+mean window length: 1.1300169587337479
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.29
+Max Delay: 32.00
+Mean NC Delay: 7.29
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 61 ---
+time: 36.07984113693237
+max window length: 6
+mean window length: 1.1192609182530795
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.12
+Max Delay: 23.00
+Mean NC Delay: 7.12
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 62 ---
+time: 35.035090923309326
+max window length: 7
+mean window length: 1.0996147495872317
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.08
+Max Delay: 26.00
+Mean NC Delay: 7.09
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 63 ---
+time: 35.18547487258911
+max window length: 8
+mean window length: 1.1130289532293987
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.16
+Max Delay: 28.00
+Mean NC Delay: 7.15
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 64 ---
+time: 39.22956109046936
+max window length: 6
+mean window length: 1.0995599559955995
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.07
+Max Delay: 23.00
+Mean NC Delay: 7.05
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 65 ---
+time: 35.887221336364746
+max window length: 10
+mean window length: 1.0941949616648412
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.03
+Max Delay: 35.00
+Mean NC Delay: 7.03
+Max NC Delay: 34.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 66 ---
+time: 37.42808389663696
+max window length: 11
+mean window length: 1.1087077093732667
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.16
+Max Delay: 38.00
+Mean NC Delay: 7.14
+Max NC Delay: 38.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 67 ---
+time: 37.6252543926239
+max window length: 9
+mean window length: 1.116825041922862
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.12
+Max Delay: 31.00
+Mean NC Delay: 7.12
+Max NC Delay: 31.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 68 ---
+time: 37.27209544181824
+max window length: 10
+mean window length: 1.0995599559955995
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.07
+Max Delay: 35.00
+Mean NC Delay: 7.07
+Max NC Delay: 35.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 69 ---
+time: 34.55900859832764
+max window length: 8
+mean window length: 1.1217732884399552
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.25
+Max Delay: 29.00
+Mean NC Delay: 7.24
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 70 ---
+time: 37.6428644657135
+max window length: 16
+mean window length: 1.1130289532293987
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.37
+Max Delay: 53.00
+Mean NC Delay: 7.37
+Max NC Delay: 53.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 71 ---
+time: 33.53674054145813
+max window length: 8
+mean window length: 1.0858229223248235
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.98
+Max Delay: 28.00
+Mean NC Delay: 6.98
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 72 ---
+time: 40.17501473426819
+max window length: 10
+mean window length: 1.1074792243767313
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.17
+Max Delay: 36.00
+Mean NC Delay: 7.17
+Max NC Delay: 35.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 73 ---
+time: 35.58785629272461
+max window length: 9
+mean window length: 1.0935960591133005
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.06
+Max Delay: 31.00
+Mean NC Delay: 7.05
+Max NC Delay: 31.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 74 ---
+time: 38.10114598274231
+max window length: 7
+mean window length: 1.1032008830022075
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.07
+Max Delay: 26.00
+Mean NC Delay: 7.07
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 75 ---
+time: 34.356682777404785
+max window length: 6
+mean window length: 1.092946965554948
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.98
+Max Delay: 23.00
+Mean NC Delay: 6.98
+Max NC Delay: 23.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 76 ---
+time: 37.529667139053345
+max window length: 7
+mean window length: 1.1148912437255996
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.17
+Max Delay: 26.00
+Mean NC Delay: 7.16
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 77 ---
+time: 38.49396061897278
+max window length: 7
+mean window length: 1.094143404488232
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.97
+Max Delay: 25.00
+Mean NC Delay: 6.97
+Max NC Delay: 25.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 78 ---
+time: 40.23235487937927
+max window length: 11
+mean window length: 1.120718697361033
+---- Full System ----
+last dec: 1996, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.27
+Max Delay: 38.00
+Mean NC Delay: 7.27
+Max NC Delay: 37.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 79 ---
+time: 38.965867042541504
+max window length: 15
+mean window length: 1.1230337078651684
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.49
+Max Delay: 53.00
+Mean NC Delay: 7.48
+Max NC Delay: 53.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 80 ---
+time: 38.852944135665894
+max window length: 7
+mean window length: 1.110678531701891
+---- Full System ----
+last dec: 1997, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.11
+Max Delay: 27.00
+Mean NC Delay: 7.12
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 81 ---
+time: 38.92075777053833
+max window length: 8
+mean window length: 1.1186345831001678
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.20
+Max Delay: 28.00
+Mean NC Delay: 7.20
+Max NC Delay: 28.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 82 ---
+time: 38.252389907836914
+max window length: 9
+mean window length: 1.0995599559955995
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.07
+Max Delay: 33.00
+Mean NC Delay: 7.08
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 83 ---
+time: 36.28396773338318
+max window length: 15
+mean window length: 1.1038100496963004
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.17
+Max Delay: 50.00
+Mean NC Delay: 7.18
+Max NC Delay: 49.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 84 ---
+time: 42.972822189331055
+max window length: 7
+mean window length: 1.102592388306674
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.07
+Max Delay: 26.00
+Mean NC Delay: 7.06
+Max NC Delay: 26.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 85 ---
+time: 43.1872239112854
+max window length: 8
+mean window length: 1.0983516483516484
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.07
+Max Delay: 30.00
+Mean NC Delay: 7.06
+Max NC Delay: 29.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 86 ---
+time: 39.349117279052734
+max window length: 9
+mean window length: 1.1261971830985915
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.26
+Max Delay: 32.00
+Mean NC Delay: 7.26
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 87 ---
+time: 35.82635307312012
+max window length: 9
+mean window length: 1.1443298969072164
+---- Full System ----
+last dec: 1998, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.39
+Max Delay: 32.00
+Mean NC Delay: 7.39
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 88 ---
+time: 40.461567640304565
+max window length: 9
+mean window length: 1.0893732970027248
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 6.96
+Max Delay: 32.00
+Mean NC Delay: 6.96
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 89 ---
+time: 35.08611536026001
+max window length: 9
+mean window length: 1.1100611450806004
+---- Full System ----
+last dec: 1997, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 8.09
+Max Delay: 33.00
+Mean NC Delay: 7.12
+Max NC Delay: 32.00
+-----------------------------------
+
+--- RTT=10, er_rates=[0.4], Repetition 90 ---
+time: 36.665682315826416
+max window length: 11
+mean window length: 1.1161362367392518
+---- Full System ----
+last dec: 1999, bls_empty: 0, buffer_empty: 0
+Normalized Goodput: 0.33
+Delivery Rate: 0.33
+Channel Usage Rate: 1.00
+Mean Delay: 7.26
+Max Delay: 38.00
+Mean NC Delay: 7.26
+Max NC Delay: 38.00
+-----------------------------------
+
+Mean and std values for RTT=10
+Node 1, Eps 0.4
+mean Normalized Goodput: 0.30 ± 0.00
+mean Delivery Rate: 0.30 ± 0.00
+mean Channel Usage Rate: 1.00 ± 0.00
+mean Mean Delay: 294.99 ± 37.46
+mean Max Delay: 588.50 ± 61.66
+mean Mean NC Delay: 294.75 ± 37.48
+mean Max NC Delay: 588.27 ± 61.71
+mean Normalized Goodput Real: 0.33 ± 0.00
+mean Delivery Rate Real: 0.33 ± 0.00
+mean Channel Usage Rate Real: 1.00 ± 0.00
+mean Mean Real Delay: 7.37 ± 0.43
+mean Max Real Delay: 31.29 ± 7.36
+-------------------------------
+Node -1, Eps 0.4
+mean Normalized Goodput: 0.33 ± 0.00
+mean Delivery Rate: 0.33 ± 0.00
+mean Channel Usage Rate: 1.00 ± 0.00
+mean Mean Delay: 7.37 ± 0.43
+mean Max Delay: 31.29 ± 7.36
+mean Mean NC Delay: 7.13 ± 0.12
+mean Max NC Delay: 31.00 ± 7.34
+mean Normalized Goodput Real: nan ± nan
+mean Delivery Rate Real: nan ± nan
+mean Channel Usage Rate Real: nan ± nan
+mean Mean Real Delay: nan ± nan
+mean Max Real Delay: nan ± nan
+-------------------------------
