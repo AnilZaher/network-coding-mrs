@@ -1,0 +1,50 @@
+@"
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE/editor files
+.idea/
+.vscode/
+**/.idea/
+**/.vscode/
+
+# Generated folders
+Plots/
+OldVersions/
+Gifs/
+ArcSimMetricsPlots/
+_robot_estimation_frames/
+_system_gif_frames/
+
+# Old SR-ARQ versions
+SR_ARQ/OldVersions/
+
+# Keep MH_NC/Data as empty folder only
+MH_NC/Data/**
+!MH_NC/Data/
+!MH_NC/Data/.gitkeep
+
+# Keep MH_NC/Results as empty folder only
+MH_NC/Results/**
+!MH_NC/Results/
+!MH_NC/Results/.gitkeep
+
+# Keep MH_NC/PastResults as empty folder only
+MH_NC/PastResults/**
+!MH_NC/PastResults/
+!MH_NC/PastResults/.gitkeep
+
+# Ignore nested git metadata
+**/.git/
+"@ | Set-Content -Encoding UTF8 .gitignore
+# Ignore nested MH_NC README that causes indexing issues
+MH_NC/README.md
+
+# Ignore external topology dataset
+MH_NC/net_sim/ns/topos/internet_topo_zoo/
+
+# Ignore external Internet Topology Zoo datasets
+**/internet_topo_zoo/**
